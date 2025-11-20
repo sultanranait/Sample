@@ -1,0 +1,22 @@
+[
+  {
+    "code": "US",
+    "name": "United States",
+    "dial_code": "+1"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "dial_code": "+92"
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "dial_code": "+44"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "dial_code": "+91"
+  }
+]
